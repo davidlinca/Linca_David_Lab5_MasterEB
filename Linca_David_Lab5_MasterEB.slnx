@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RiskClasificationWebAPI/RiskClasificationWebAPI.csproj" />
+  <Project Path="Linca_David_Lab5_MasterEB.csproj" />
+</Solution>
